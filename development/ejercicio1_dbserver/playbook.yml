@@ -3,7 +3,7 @@
   tasks:
    - name: enable and start MariaDB server
      service:
-       name: httpd
+       name: chronyd
        enabled: yes
        state: started
 

@@ -1,6 +1,7 @@
 - hosts: dbservers
   become: yes
   gather_facts: no
+  become_method: su
   tasks:
    - name: install MariaDB server
      dnf5:

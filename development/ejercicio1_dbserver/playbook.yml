@@ -3,7 +3,7 @@
   gather_facts: no
   tasks:
    - name: install MariaDB server
-     dnf:
+     dnf5:
        name: mariadb-server
        state: latest
 

@@ -2,7 +2,7 @@
   become_method: sudo
   tasks:
    - name: install MariaDB server
-     yum:
+     ansible.builtin.dnf:
        name: mariadb-server
        state: latest
 

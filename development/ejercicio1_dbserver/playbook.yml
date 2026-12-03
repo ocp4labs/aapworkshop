@@ -1,9 +1,13 @@
 - hosts: dbservers
   become_method: sudo
   tasks:
+   - name: install MariaDB server
+     yum:
+       name: mariadb-server
+       state: latest
+
    - name: enable and start MariaDB server
      service:
-       name: chronyd
+       name: mariadb
        enabled: yes
        state: started
-
